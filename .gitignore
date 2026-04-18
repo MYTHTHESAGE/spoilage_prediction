@@ -1,0 +1,25 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Database
+*.db
+*.sqlite3
+
+# Checkpoints
+*.pkl
+*.joblib
+models/*.pkl
+models/*.joblib
+
+# Generated Mock Data
+data/cargo_data.csv
+data/*.csv
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
